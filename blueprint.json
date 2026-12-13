@@ -26,6 +26,7 @@
    "consts": {
     "WP_ENVIRONMENT_TYPE": "staging",
     "DISALLOW_FILE_EDIT": true,
+    "QINWAN_DEMO_LOGIN_HINT": true,
     "QINWAN_DEMO_CLEAN_FRONT": true
    }
   },

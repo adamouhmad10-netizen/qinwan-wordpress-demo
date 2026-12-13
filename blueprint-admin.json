@@ -25,7 +25,8 @@
    "step": "defineWpConfigConsts",
    "consts": {
     "WP_ENVIRONMENT_TYPE": "staging",
-    "DISALLOW_FILE_EDIT": true
+    "DISALLOW_FILE_EDIT": true,
+    "QINWAN_DEMO_LOGIN_HINT": true
    }
   },
   {
